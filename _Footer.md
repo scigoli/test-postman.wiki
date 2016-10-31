@@ -1,1 +1,0 @@
-https://github.com/scigoli/test-postman/wiki/_new?wiki%5Bname%5D=_Footer#
